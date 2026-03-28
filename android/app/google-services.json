@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "648197540164",
+    "project_id": "prueba1234-bfaaa",
+    "storage_bucket": "prueba1234-bfaaa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:648197540164:android:0b4039dca8cd12f4e42f11",
+        "android_client_info": {
+          "package_name": "com.example.diariomestrual"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFbzBIQ7oJ4rcGHCRh4J7QBsPdCv63M2A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
